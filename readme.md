@@ -52,7 +52,7 @@ flowchart TD
 
 start@{ shape: "circ", label: "Start"}
 input@{ shape: "lean-r", label: "r"}
-if@{ shape: "diamond", label: "r/7 == 0"}
+if@{ shape: "diamond", label: "r % 7 == 0"}
 pi@{shape: "rect", label: "Pi = 22/7"}
 pi2@{shape: "rect", label: "Pi = 3.14"}
 luas@{shape: "rect", label: "Luas = r² x Pi"}
