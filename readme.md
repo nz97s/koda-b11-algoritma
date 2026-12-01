@@ -39,16 +39,28 @@ if -- false --> hasil2 --> stop
 1. MULAI
 1. INPUTKAN JARI JARI LINGKARAN
 1. JIKA NILAI JARI JARI DARI LINGKARAN HABIS DI BAGI 7 MAKA NILAI PI MENGGUNAKAN 22per7
-1. JIKA NILAI JARI JARI DARI LINGKARAN TIDAK HABIS DI BAGI 7 MAKA NILAI MENGGUNAKAN 3,14
-1. MULAI MENGITUNG LUAS LINGKARAN
-1. KUADRATKAN JARI JARI LINGKARAN, LALU KALI DENGAN NILAI PI
-1. MULAI MENGHITUNG KELILING LINGKARAN
-1. KALI NILAI PI DENGAN 2 LALU KALI DENGAN JARI JARI LINGKARAN
+1. JIKA TIDAK MAKA NILAI PI MENGGUNAKAN 3,14
+1. MENGHITUNG LUAS, JARI JARI DI KUADRATKAN LALU KALI DENGAN PI
+1. MENGHITUNG KELILING, DUA DIKALI PI KALI JARI JARI LINGKARAN 
 1. TAMPILKAN HASIL DARI LUAS DAN KELILNG LINGKARAN
 1. SELESAI
 
 
 ### FLOWCHART
 ```mermaid
-flowchart ld
+flowchart TD
+
+start@{ shape: "circ", label: "Start"}
+input@{ shape: "lean-r", label: "r"}
+if@{ shape: "diamond", label: "r/7 == 0"}
+pi@{shape: "rect", label: "Pi = 22/7"}
+pi2@{shape: "rect", label: "Pi = 3.14"}
+luas@{shape: "rect", label: "Luas = r² x Pi"}
+keliling@{ shape: "rect", label: "Keliling = 2 x Pi x r"}
+output@{ shape: "lean-r", label: "Luas Keliling"}
+
+start --> input --> if
+if -- true --> pi --> luas --> keliling --> output
+if -- true --> pi2 --> luas --> keliling --> output
+
 ```
