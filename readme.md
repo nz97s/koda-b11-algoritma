@@ -25,9 +25,9 @@ flowchart LR
 start@{ shape: "circ", label: "Start"}
 input@{ shape: "lean-r", label: "x"}
 if@{ shape: "diamond", label: "x % 2 == 0"}
-hasil@{ shape: "rect", label: "Hasil = Ganjil"}
-hasil2@{ shape: "rect", label: "Hasil = Genap"}
-output@{ shape: "lean-r", label: "HASIL"}
+hasil@{ shape: "rect", label: "Hasil = Genap"}
+hasil2@{ shape: "rect", label: "Hasil = Ganjil"}
+output@{ shape: "lean-r", label: "Hasil"}
 stop@{ shape: "dbl-circ", label: "Stop"}
 
 start --> input --> if
