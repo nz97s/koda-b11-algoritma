@@ -31,7 +31,7 @@ output@{ shape: "lean-r", label: "HASIL"}
 stop@{ shape: "dbl-circ", label: "Stop"}
 
 start --> input --> if
-if --> hasil --> output --> stop
+if -- true --> hasil --> output --> stop
 if -- false --> hasil2 --> output --> stop
 ```
 
