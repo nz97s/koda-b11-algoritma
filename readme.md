@@ -32,6 +32,8 @@ start --> input --> if
 if -- true --> hasil --> stop
 if -- false --> hasil2 --> stop
 ```
+### Psuedo-code
+
 
 ```
 DECLARE angka : INTEGER
@@ -76,4 +78,29 @@ start --> input --> if
 if -- true --> pi --> luas --> keliling --> output
 if -- false --> pi2 --> luas 
 output --> stop
+```
+
+### Psuedo-code
+
+
+```
+DECLARE r : INTEGER
+DECLARE pi : REAL
+DECLARE pu2 : REAL
+DECLARE luas : REAL
+DECLARE keliling : REAL
+
+INPUT r
+pi <- 22/7
+pi2 <- 3.14
+
+IF r MOD 7 = 0 THEN
+    luas <- (r * r) * pi
+    keliling <- 2 * r * pi
+ELSE 
+    luas <- (r * r) * pi2
+    keliling <- 2 * r * pi2
+ENDIF
+
+OUTPUT luas, keliling
 ```
