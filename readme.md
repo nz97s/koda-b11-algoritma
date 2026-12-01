@@ -24,14 +24,13 @@ flowchart LR
 start@{ shape: "circ", label: "Start"}
 input@{ shape: "lean-r", label: "x"}
 if@{ shape: "diamond", label: "x % 2 == 0"}
-hasil@{ shape: "rect", label: "Hasil = Genap"}
-hasil2@{ shape: "rect", label: "Hasil = Ganjil"}
-output@{ shape: "lean-r", label: "Hasil"}
+hasil@{ shape: "lean-r", label: "Genap"}
+hasil2@{ shape: "lean-r", label: "Ganjil"}
 stop@{ shape: "dbl-circ", label: "Stop"}
 
 start --> input --> if
-if -- true --> hasil --> output --> stop
-if -- false --> hasil2 --> output --> stop
+if -- true --> hasil --> stop
+if -- false --> hasil2 --> stop
 ```
 
 
