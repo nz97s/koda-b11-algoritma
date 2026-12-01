@@ -35,16 +35,13 @@ if -- false --> hasil2 --> stop
 
 ```
 DECLARE angka : INTEGER
-DECLARE hasil : STRING
 
 angka <- 10
 
 IF angka MOD 2 = 0 THEN
-    hasil <- "GENAP"
-    OUTPUT hasil
+    OUTPUT "GENAP"
 ELSE 
-    hasil <-"GANJIL"
-    OUTPUT hasil
+    OUTPUT "GANJIL"
 ENDIF
 ```
 
