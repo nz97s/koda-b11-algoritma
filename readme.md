@@ -23,11 +23,11 @@
 ```mermaid
 flowchart LR
 start@{ shape: "circ", label: "Start"}
-input@{ shape: "lean-r", label: "x = "}
+input@{ shape: "lean-r", label: "x"}
 if@{ shape: "diamond", label: "x % 2 == 0"}
 hasil@{ shape: "rect", label: "Ganjil"}
 hasil2@{ shape: "rect", label: "Genap"}
-output@{ shape: "rect", label: "TAMPILKAN HASIL"}
+output@{ shape: "lean-r", label: "TAMPILKAN HASIL"}
 stop@{ shape: "dbl-circ", label: "Stop"}
 
 start --> input --> if
