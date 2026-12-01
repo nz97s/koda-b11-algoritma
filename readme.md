@@ -57,10 +57,12 @@ pi@{shape: "rect", label: "Pi = 22/7"}
 pi2@{shape: "rect", label: "Pi = 3.14"}
 luas@{shape: "rect", label: "Luas = r² x Pi"}
 keliling@{ shape: "rect", label: "Keliling = 2 x Pi x r"}
+luas2@{shape: "rect", label: "Luas = r² x Pi"}
+keliling2@{ shape: "rect", label: "Keliling = 2 x Pi x r"}
 output@{ shape: "lean-r", label: "Luas Keliling"}
 
 start --> input --> if
 if -- true --> pi --> luas --> keliling --> output
-if -- true --> pi2 --> luas --> keliling --> output
+if -- true --> pi2 --> luas2 --> keliling2 --> output
 
 ```
