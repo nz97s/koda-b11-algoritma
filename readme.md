@@ -87,16 +87,18 @@ output --> stop
 DECLARE r : INTEGER
 DECLARE luas : REAL
 DECLARE keliling : REAL
+DECLARE Pi : REAL
 
 INPUT r
 
 IF r MOD 7 = 0 THEN
-    luas <- (r * r) * 22/7
-    keliling <- 2 * r * 22/7
+    Pi <- 22/7
 ELSE 
-    luas <- (r * r) * 3.14
-    keliling <- 2 * r * 3.14
+    Pi <- 3.14
 ENDIF
+
+luas <- (r * r) * Pi
+keliling <- 2 * Pi * r
 
 OUTPUT luas, keliling
 ```
