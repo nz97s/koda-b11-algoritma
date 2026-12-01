@@ -36,7 +36,7 @@ if -- false --> hasil2 --> stop
 ```
 DECLARE angka : INTEGER
 
-angka <- 10
+INPUT angka
 
 IF angka MOD 2 = 0 THEN
     OUTPUT "GENAP"
