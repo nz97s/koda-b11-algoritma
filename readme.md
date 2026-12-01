@@ -85,21 +85,17 @@ output --> stop
 
 ```
 DECLARE r : INTEGER
-DECLARE pi : REAL
-DECLARE pu2 : REAL
 DECLARE luas : REAL
 DECLARE keliling : REAL
 
 INPUT r
-pi <- 22/7
-pi2 <- 3.14
 
 IF r MOD 7 = 0 THEN
-    luas <- (r * r) * pi
-    keliling <- 2 * r * pi
+    luas <- (r * r) * 22/7
+    keliling <- 2 * r * 22/7
 ELSE 
-    luas <- (r * r) * pi2
-    keliling <- 2 * r * pi2
+    luas <- (r * r) * 3.14
+    keliling <- 2 * r * 3.14
 ENDIF
 
 OUTPUT luas, keliling
